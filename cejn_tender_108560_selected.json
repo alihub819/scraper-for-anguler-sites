@@ -1,0 +1,39 @@
+{
+  "url": "https://cejn.gov.me/tenders/view-tender/108560",
+  "tender_id": "108560",
+  "page_title": "CeJN",
+  "narucilac_naziv": "JU DOM STARIH BIJELO POLJE",
+  "opis_predmeta_javne_nabavke": "Kupovina novog kombi vozila za potrebe prevoza korisnika",
+  "table_4": {
+    "table_index": 4,
+    "caption": "",
+    "headers": [
+      "",
+      "Opis predmeta nabavke",
+      "Bitne karakteristike predmeta nabavke",
+      "Odgovor",
+      "Količina",
+      "Ponuđena cijena bez PDV"
+    ],
+    "records": [
+      {
+        "": "1",
+        "Opis predmeta nabavke": "Kupovina novog kombi vozila za potrebe prevoza korisnika",
+        "Bitne karakteristike predmeta nabavke": "Broj sjedišta: 8 -Broj vrata: 5 -Pogon: na prednjoj osovini -Zapremina motora: ccm, Min 2000-Max 2200 -Snaga motora: KW, Min 130 KW -Mjenjač: Automatski -Emisija štetnih gasova: EURO VI standard -Gorivo: Dizel -Dužina vozila: mm, Min 5.100-Max 5.400 -Međuosovinsko rastojanje: mm, Max 3.300 -Zapremina prtljaznika: 1, Min 840 -Visina vozila: mm, Max 1.950 Oprema vozila: Sistem pomoći pri naglom kočenju, Elektronska raspodjela kočione sile, Kontrola proklizavanja pogonskih točkova, Kontrola stabilnosti vozila, Vazdušni jastuk za vozača i suvozača, Bočni vazdušni jastuci za vozača i suvozača, Vazdušne zavjese za putnike u 1.,2. I 3.redu, Sistem prethodnog registrovanja i upozoravanja na eventualni sudar sa automatskom pomoći kod kočenja, Sistem za prepoznavanje saobraćajnih znakova, Aktivni sistem za alarmiranje kod nenamjernog prelaska vozne trake, Stop&Start- samostalno gašenje i pokretanje motora, Sistem pomoć pri kretanju uz brdo, Sistem kontrole pritiska u gumama, Automatski klima uređaj, Tempomat s prepoznavanjem ograničenja brzine putem sistema za prepoznavanje saobraćajnik znakova, Zadnja podizna vrata s brisačem i grijanjem zadnjeg stakla, Električno podesiva i grijana spoljna ogledala, Upravljanje audio sistemom i telefonom preko ručica iza upravljača, 10”multi-informacijski ekran u boji, 10”centralni ekran osjetljiv na dodir, Grijanje upravljača, Bočna električna klizna vrata na lijevoj i desnoj strani, Sistem otvaranja bočnih kliznih vrata pokretom noge Webasto grijanje sa mogućnošću daljinskog upravljanja, 17” aluminijske felne, LED dnevna svjetla, BiLed prednja svijetla, Dodatno zatamnjena stakla pozadi, Prednji i zadnji parking senzori, Kamera za vožnja unazad, Broj sjedišta 8,Raspored sjedišta: vozač, suvozač, 3 sjedišta u drugom i 3 sjedišta u trećem redu.",
+        "Odgovor": "",
+        "Količina": "1 kom.",
+        "Ponuđena cijena bez PDV": ""
+      }
+    ]
+  },
+  "links": [
+    {
+      "text": "TENDERSKA DOKUMENTACIJA KOMBI.docx",
+      "url": "javascript:void(0)"
+    },
+    {
+      "text": "Izjava naručioca o nepostojanju sukoba interesa.pdf",
+      "url": "javascript:void(0)"
+    }
+  ]
+}
